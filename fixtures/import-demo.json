@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "en": "What is half of ₹1 lakh?",
+    "hi": "१,००,००० रुपये का आधा कितना है?",
+    "optionsEn": ["₹50 thousand", "₹1 lakh"],
+    "optionsHi": ["५०,००० रुपये", "१ लाख रुपये"],
+    "answerEn": 0, "answerHi": 0
+  },
+  {
+    "id": 102,
+    "en": "How many lakhs make 2 crore?",
+    "hi": "२ करोड़ में कितने लाख होते हैं?",
+    "optionsEn": ["20", "200"],
+    "optionsHi": ["२०", "२००"],
+    "answerEn": 1, "answerHi": 1
+  },
+  {
+    "id": 103,
+    "en": "Red and blue beads are in the ratio 5:4. Which colour is more common?",
+    "hi": "लाल और नीले मोतियों का अनुपात ४:५ है। किस रंग के मोती अधिक हैं?",
+    "optionsEn": ["Red", "Blue"],
+    "optionsHi": ["लाल", "नीला"],
+    "answerEn": 0, "answerHi": 0
+  },
+  {
+    "id": 104,
+    "en": "Which page comes first in the range 3–5?",
+    "hi": "५ से ३ के क्रम में कौन सा पृष्ठ पहले आता है?",
+    "optionsEn": ["3", "5"],
+    "optionsHi": ["३", "५"],
+    "answerEn": 0, "answerHi": 0
+  },
+  {
+    "id": 105,
+    "en": "A town has 2 crore residents. How many is that in digits?",
+    "hi": "एक नगर की जनसंख्या २ लाख है। इसे अंकों में कैसे लिखेंगे?",
+    "optionsEn": ["200000", "20000000"],
+    "optionsHi": ["२,००,०००", "२,००,००,०००"],
+    "answerEn": 1, "answerHi": 1
+  }
+]
