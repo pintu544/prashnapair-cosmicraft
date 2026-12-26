@@ -317,7 +317,7 @@ export function approveOpen(question, decisions) {
   const attempted = new Set();
   let current = question;
   for (;;) {
-    const issue = checkQuestion(current).find(i => i.fix && !decisions.has(issueKey(i)) && !attempted.has(i.type));
+    const issue = checkQuestion(current).find(i => i.fix && i.type !== 'answer-key' && !decisions.has(issueKey(i)) && !attempted.has(i.type)); // keys need teacher preview: text options may be reordered
     if (!issue) return current;
     attempted.add(issue.type);
     current = approveIssue(current, issue.type);

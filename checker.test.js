@@ -76,7 +76,7 @@ test('approving only Q9 leaves the original eight issues and fixtures unchanged'
   const initial = checkPaper(PAPER);
   const partial = PAPER.map(q => q.id === 9 ? approveIssue(q,'unit') : q);
   assert.deepEqual(checkPaper(partial), initial.slice(0,8));
-  assert.deepEqual(checkPaper(partial.map(approveAll)), []);
+  const bulked=partial.map(approveAll); assert.deepEqual(checkPaper(bulked).map(i=>i.qid+':'+i.type),['5:answer-key']); assert.deepEqual(checkPaper(bulked.map(q=>approveIssue(q,'answer-key'))),[]);
   assert.deepEqual(checkPaper(PAPER), initial);
   assert.equal(approveIssue(partial[8],'unit'), partial[8]);
 });
@@ -263,3 +263,5 @@ test('ordered relationship discrepancies have literal evidence and no automatic 
   assert.deepEqual(checkQuestion(q).map(i=>i.type),['ratio','number']);
   assert.equal(approveAll(q).hi,'४:५ और 6 किग्रा');
 });
+
+test('bulk never changes a key when text options are reordered',()=>{const q={id:99,en:'Capital?',hi:'राजधानी?',optionsEn:['Patna','Gaya'],optionsHi:['गया','पटना'],answerEn:0,answerHi:1};assert.equal(approveAll(q).answerHi,1)});

@@ -9,7 +9,7 @@ Live: https://prashnapair-cosmicraft.vercel.app · Repo: https://github.com/pint
 Run `node --test` from the project directory. To use the browser UI, serve the directory with `python3 -m http.server 5173 --bind 127.0.0.1` on a free port and open [the local paper](http://127.0.0.1:5173/).
 
 - Select **Approve correction** beside a finding to apply that edit and recheck the question. A finding that fails re-verification stays open.
-- **Approve all corrections & re-verify** checks each remaining correction against the latest paper. **Dismiss** leaves the question unchanged, marks the finding as dismissed and excludes it from the open count and bulk approval.
+- **Approve all corrections & re-verify** checks each remaining correction against the latest paper, except answer keys: a key change always needs individual teacher preview because text options may be reordered. **Dismiss** leaves the question unchanged, marks the finding as dismissed and excludes it from the open count and bulk approval.
 - **Export audit JSON** saves the current `paper`, open `issues`, separate `dismissed` findings and `exportedAt` timestamp. **Reset paper** or **Restore demo paper** returns to the original 20 questions. Refreshing clears all local edits and imports.
 
 ## Import a paper

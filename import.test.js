@@ -64,7 +64,7 @@ test('unequal options cannot produce out-of-bounds keys or non-resolving proposa
   const missing = {...PAPER[5],answerEn:3,answerHi:0};
   assert.equal(approveIssue(missing,'answer-key'),missing);
   assert.equal(approveOpen(missing,new Set(['6:missing-option'])),missing);
-  assert.deepEqual(checkPaper([approveOpen(missing,new Set())]),[]);
+  const bulked=approveOpen(missing,new Set()); assert.deepEqual(checkPaper([bulked]).map(i=>i.type),['answer-key']); assert.deepEqual(checkPaper([approveIssue(bulked,'answer-key')]),[]);
   const extra = {...q,optionsEn:['a','b'],answerEn:0};
   assert.equal(approveIssue(extra,'missing-option'),extra);
   const tooLong = {...q,en:'not',hi:'क'.repeat(5000)};
