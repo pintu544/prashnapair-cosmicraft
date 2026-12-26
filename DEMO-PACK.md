@@ -26,3 +26,7 @@ The sample uses stable IDs and contains no answer sheet for the checker. Reloadi
 For a dismissal check, dismiss Q103 before exporting. The audit should have two open issues and one dismissed ratio. Reimporting that audit recomputes all three findings.
 
 [Desktop screenshot](docs/import-desktop.png) · [375px mobile screenshot](docs/import-mobile.png)
+
+
+## Voice script (read exactly, ~90s)
+"One dropped Hindi word can reverse an exam question. PrashnaPair checks English and Hindi papers side by side. It found nine seeded defects, with zero false alarms on eleven clean questions. Watch Q9: eighty litres became eighty kilograms in Hindi. I approve the correction, and it re-verifies. Now approve all: nine defects go to zero, and the missing nahi is restored. Teachers can paste their own paper, check lakh and crore, ratios and ranges, reject wrong suggestions, and export a full audit. PrashnaPair catches the defect before students do."
